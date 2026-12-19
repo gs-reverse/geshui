@@ -14,7 +14,7 @@
   <img src="screens/03-records.png" width="230" alt="收入纳税明细查询结果（示例数据）">
 </p>
 
-*以上截图使用示例数据，由 v1.9.29 内核实际渲染；完整 13 张见[发行页界面预览](https://gs-reverse.github.io/geshui/#screens)。*
+*以上截图由 v1.9.29 内核实际渲染，展示时使用了脱敏示例数据（示例公司「星河示例科技有限公司」及示例税号、金额），仅用于呈现界面，安装包内置种子数据以实际打开为准；完整 13 张见[发行页界面预览](https://gs-reverse.github.io/geshui/#screens)。*
 
 ## 这是什么
 
@@ -84,7 +84,7 @@ sha256sum geshui-1.9.29-dist.apk
 ├── guide.html          使用说明书
 ├── disclaimer.html     免责声明
 ├── assets/             站点样式与脚本（零外部依赖）
-├── screens/            13 张 v1.9.29 真实界面截图（示例数据）
+├── screens/            13 张 v1.9.29 界面截图（脱敏示例数据渲染）
 ├── favicon.svg
 ├── llms.txt / sitemap.xml / robots.txt
 └── README.md
