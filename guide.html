@@ -131,7 +131,7 @@
           <ul>
             <li><strong>提示「解析软件包时出现问题」</strong>：多为下载不完整或系统版本低于 Android 5.0。请重新下载并校验 SHA-256。</li>
             <li><strong>提示「未知来源」或厂商风险警告</strong>：本应用没有在应用商店上架，系统会给出提醒。请确认文件来自本页列出的渠道且校验值一致后，再自行决定是否继续安装。</li>
-            <li><strong>首次打开没有网络也能看到界面</strong>：内置示例数据随安装包提供，离线也能浏览与练习；激活兑换、实名与公告更新需要联网。</li>
+            <li><strong>首次打开没有网络也能看到界面</strong>：内置示例数据随安装包提供，离线也能浏览与练习；激活兑换、续期、授权状态校验、实名与公告更新需要联网。</li>
           </ul>
 
           <h2 id="tour">界面导览</h2>
@@ -151,6 +151,24 @@
 
           <h2 id="activate">激活与授权</h2>
           <p>GS-REVERSE 采用「设备绑定 + 激活券」的方式解锁完整展示能力，不设账号密码，也不需要注册手机号。</p>
+          <h3>授权档位与期限</h3>
+          <div class="table-wrap">
+            <table class="pricing-table">
+              <thead><tr><th>档位</th><th>期限</th><th>参考价</th></tr></thead>
+              <tbody>
+                <tr><td>1个月</td><td>30 天</td><td>200 元</td></tr>
+                <tr><td>一个季度</td><td>90 天</td><td>250 元</td></tr>
+                <tr><td>半年</td><td>180 天</td><td>300 元</td></tr>
+                <tr><td>一年</td><td>365 天</td><td>400 元</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <ul>
+            <li><strong>计时方式：</strong>授权自激活兑换起，按所选档位对应的天数计算。</li>
+            <li><strong>到期处理：</strong>到期后授权失效，完整功能不可用；如需继续使用，请续期或重新获取新的激活码。到期不会自动续费。</li>
+            <li><strong>联网校验：</strong>激活、续期与授权状态校验需要联网，授权是否有效以发行方联网校验结果为准；到期、被吊销或与设备不匹配时授权失效。</li>
+          </ul>
+          <p>其他公开价目：单独定制数据 50 元 / 次；成功推荐一位新用户返 30 元。以上均为参考价，最新价目、办理与咨询方式以 <a href="https://gs.g0v.info/api/get" target="_blank" rel="noopener">官方下载页「查看定价」</a> 为准（页面列有微信号：MapleAndBook）。本发行页不提供在线支付，也不附带任何可用的激活码。</p>
           <h3>未激活状态</h3>
           <ul>
             <li>可以打开并浏览各页面，查看内置示例数据。</li>
@@ -166,10 +184,10 @@
             <li>回到激活页输入激活码，保持联网并点击「激活」。兑换成功后本机即完成绑定，水印移除，完整功能解锁。</li>
           </ol>
           <h3>获取激活码</h3>
-          <p>本发行页不提供在线支付，也不附带任何可用的激活码。如需获取或对激活状态有疑问，请到 <a href="https://github.com/gs-reverse/geshui/issues" target="_blank" rel="noopener">GitHub 仓库 Issues</a> 咨询。设备码可以公开提供；<strong>不要</strong>在公开 Issue 中附带姓名、身份证号等个人信息。</p>
+          <p>本发行页不提供在线支付，也不附带任何可用的激活码。如需获取、续期或对激活状态有疑问，请到 <a href="https://github.com/gs-reverse/geshui/issues" target="_blank" rel="noopener">GitHub 仓库 Issues</a> 咨询，或通过官方下载页的公开联系方式办理。设备码可以公开提供；<strong>不要</strong>在公开 Issue 中附带姓名、身份证号等个人信息。</p>
           <div class="callout warn">
             <span class="ci">!</span>
-            <div><strong>换机提醒：</strong>激活码与当前设备绑定。更换手机、卸载重装或清除应用数据后设备码可能改变，需要重新获取激活码。激活和兑换需要联网，请保持网络可用。</div>
+            <div><strong>换机与到期提醒：</strong>激活码与当前设备绑定。更换手机、卸载重装或清除应用数据后设备码可能改变，需要重新获取激活码。授权到期后需续期或重新获取新的激活码；激活、续期与授权校验需要联网，请保持网络可用。</div>
           </div>
 
           <h2 id="identity">实名信息：每台设备仅可修改一次</h2>
