@@ -48,7 +48,7 @@
       <h1>从安装到上手，<br>一文读懂 GS-REVERSE</h1>
       <p class="doc-sub">这份说明书按真实使用顺序编写：先装好、再激活，然后学会改数据、查明细、体验汇算与开具。阅读前请先记住一句话——它是一个练习工具，不是办税工具。</p>
       <div class="doc-meta">
-        <span>适用版本：v1.9.29（Android）</span>
+        <span>适用版本：v1.9.30（Android）</span>
         <span>更新日期：2026-12-19</span>
         <span>预计阅读：8 分钟</span>
       </div>
@@ -98,9 +98,9 @@
             <table>
               <thead><tr><th>项目</th><th>说明</th></tr></thead>
               <tbody>
-                <tr><td>当前版本</td><td>v1.9.29（versionCode 10929）</td></tr>
-                <tr><td>安装包文件名</td><td><span class="code">geshui-1.9.29-dist.apk</span></td></tr>
-                <tr><td>文件大小</td><td>8,686,651 字节（约 8.28 MiB）</td></tr>
+                <tr><td>当前版本</td><td>v1.9.30（versionCode 10930）</td></tr>
+                <tr><td>安装包文件名</td><td><span class="code">geshui-1.9.30-dist.apk</span></td></tr>
+                <tr><td>文件大小</td><td>8,690,747 字节（约 8.29 MiB）</td></tr>
                 <tr><td>支持系统</td><td>Android 5.0（API 21）及以上，targetSdk 34</td></tr>
                 <tr><td>包名</td><td><span class="code">com.geshui.mvp</span></td></tr>
                 <tr><td>下载渠道</td><td>本页 GitHub Releases；发行站镜像 <span class="code">https://gs.g0v.info/dl/geshui-latest.apk</span>（始终为最新正式版）</td></tr>
@@ -118,13 +118,13 @@
 
           <h3>校验文件完整性</h3>
           <p>在 Windows PowerShell 中进入下载目录后执行：</p>
-          <pre class="code-block"><code>Get-FileHash .\geshui-1.9.29-dist.apk -Algorithm SHA256</code></pre>
+          <pre class="code-block"><code>Get-FileHash .\geshui-1.9.30-dist.apk -Algorithm SHA256</code></pre>
           <p>在命令提示符（cmd）中执行：</p>
-          <pre class="code-block"><code>certutil -hashfile geshui-1.9.29-dist.apk SHA256</code></pre>
+          <pre class="code-block"><code>certutil -hashfile geshui-1.9.30-dist.apk SHA256</code></pre>
           <p>在 macOS / Linux 中执行：</p>
-          <pre class="code-block"><code>sha256sum geshui-1.9.29-dist.apk</code></pre>
+          <pre class="code-block"><code>sha256sum geshui-1.9.30-dist.apk</code></pre>
           <p>正确的 SHA-256 应为（不区分大小写）：</p>
-          <pre class="code-block"><code>C86DBBD45B33640D52427014B897A88B0B9FA425A8854112159B5D1EFB288576</code></pre>
+          <pre class="code-block"><code>E2FB9404733750D2151B7DBE8EFC91558D6D329FC656743424C0B1B121B33B40</code></pre>
           <p>同一版本的校验值也写在 Release 页的 <span class="code">SHA256SUMS.txt</span> 中。若计算结果不一致，说明下载不完整或文件被替换，请删除后重新下载，不要安装。</p>
 
           <h3>常见安装问题</h3>
@@ -288,7 +288,7 @@
           <h2 id="support">更新、反馈与版本</h2>
           <h3>版本与更新</h3>
           <ul>
-            <li>当前公开发行版本：<strong>v1.9.29（versionCode 10929，2026-12-19）</strong>。</li>
+            <li>当前公开发行版本：<strong>v1.9.30（versionCode 10930，2026-12-19）</strong>。</li>
             <li>新版本会发布在本仓库的 Releases 页面与发行站；应用内也会通过公告提示版本变化。</li>
             <li>低于最低支持版本时，应用可能弹出升级提示。请以本页与 GitHub Releases 提供的安装包为准。</li>
             <li>暂未提供 iOS 版本与网页版公开下载。</li>
@@ -300,6 +300,7 @@
             <table>
               <thead><tr><th>版本</th><th>日期</th><th>说明</th></tr></thead>
               <tbody>
+                <tr><td>v1.9.30</td><td>2026-12-19</td><td>公开安装包内置种子改为示例单位信息（示例公司、示例税号与示例税务机关），不再包含真实扣缴单位；既有用户本地数据保持不变。</td></tr>
                 <tr><td>v1.9.29</td><td>2026-12-19</td><td>公开发行页与 GitHub Release 首次上线；Android 安装包 8.28 MiB，附 SHA-256 校验。</td></tr>
               </tbody>
             </table>
