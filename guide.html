@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>使用说明书 · GS-REVERSE 个税界面复刻练习版</title>
+<meta name="description" content="GS-REVERSE 使用说明书：安装与校验、界面导览、激活与设备绑定、实名仅改一次规则、收入明细编辑与批量导入、年度汇算与纳税记录演示、数据隐私与常见问题。">
+<meta name="theme-color" content="#f4f6fc">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="canonical" href="https://gs-reverse.github.io/geshui/guide.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="GS-REVERSE">
+<meta property="og:title" content="使用说明书 · GS-REVERSE">
+<meta property="og:description" content="从安装、激活到日常使用，一文读懂 GS-REVERSE 个税界面复刻练习版。">
+<meta property="og:url" content="https://gs-reverse.github.io/geshui/guide.html">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html" aria-label="GS-REVERSE 首页">
+      <span class="brand-mark" aria-hidden="true">GS</span>
+      <span class="brand-text">GS-REVERSE</span>
+      <span class="brand-pill">复刻练习版</span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="index.html#features">功能</a>
+      <a href="index.html#screens">界面</a>
+      <a href="index.html#download">下载</a>
+      <a href="guide.html" class="active" aria-current="page">使用说明</a>
+      <a href="index.html#faq">常见问题</a>
+      <a href="disclaimer.html">免责声明</a>
+    </nav>
+    <div class="nav-right">
+      <a class="nav-cta" href="index.html#download">获取安装包</a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="navLinks">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="doc-hero">
+    <div class="wrap">
+      <div class="breadcrumb"><a href="index.html">首页</a><i>/</i><span>使用说明书</span></div>
+      <span class="kicker">USER GUIDE · 使用说明书</span>
+      <h1>从安装到上手，<br>一文读懂 GS-REVERSE</h1>
+      <p class="doc-sub">这份说明书按真实使用顺序编写：先装好、再激活，然后学会改数据、查明细、体验汇算与开具。阅读前请先记住一句话——它是一个练习工具，不是办税工具。</p>
+      <div class="doc-meta">
+        <span>适用版本：v1.9.29（Android）</span>
+        <span>更新日期：2026-12-19</span>
+        <span>预计阅读：8 分钟</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="doc-wrap" style="padding-top:0">
+    <div class="wrap">
+      <div class="doc-layout">
+        <aside class="toc" aria-label="目录">
+          <b>目录 · CONTENTS</b>
+          <a href="#what">1. 这是什么</a>
+          <a href="#install">2. 安装与启动</a>
+          <a href="#tour">3. 界面导览</a>
+          <a href="#activate">4. 激活与授权</a>
+          <a href="#identity">5. 实名信息仅改一次</a>
+          <a href="#records">6. 资料与收入明细</a>
+          <a href="#profile">7. 家庭成员、任职与银行卡</a>
+          <a href="#demo">8. 年度汇算与记录开具</a>
+          <a href="#care">9. 关怀版</a>
+          <a href="#privacy">10. 数据、隐私与联网</a>
+          <a href="#support">11. 更新、反馈与版本</a>
+        </aside>
+
+        <article class="doc-article">
+          <div class="callout warn">
+            <span class="ci">!</span>
+            <div><b>先读这一条：</b>GS-REVERSE 是非官方的个税 App 界面复刻<strong>练习版</strong>，与税务机关无关联，不接入电子税务局。应用内所有「申报」「缴款」「退税」「开具」均为本地演示，不产生任何真实涉税结果或法律效力。</div>
+          </div>
+
+          <h2 id="what">这是什么</h2>
+          <p>GS-REVERSE 把个税 App 里最常用的界面与操作路径做成了一个 Android 练习工具：你可以像使用真实应用一样浏览首页、待办、办&amp;查、消息、我的，查询按月展示的收入纳税明细，编辑个人资料、家庭成员、任职受雇与银行卡，体验综合所得年度汇算和纳税记录开具的完整流程。</p>
+          <p>它和真实办税应用的区别很明确：</p>
+          <ul>
+            <li><strong>数据是本地示例或你亲手录入的</strong>：首次打开看到的是内置示例数据（示例纳税人、示例公司、示例金额），不代表任何真实个人，也不来自税务机关。</li>
+            <li><strong>计算仅供学习参考</strong>：内置累计预扣法与年度汇算算法用于演示界面变化，不保证与官方口径一致。</li>
+            <li><strong>不提供真实涉税服务</strong>：不能用于报税、缴费、退税、开具真实纳税记录，也不能替代任何官方渠道。</li>
+          </ul>
+          <div class="callout info">
+            <span class="ci">i</span>
+            <div>建议全程使用示例信息练习。如确需填写真实资料，请自行评估风险：本工具无法保证与官方系统同等的数据安全等级。</div>
+          </div>
+
+          <h2 id="install">安装与启动</h2>
+          <h3>系统要求与安装包</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>项目</th><th>说明</th></tr></thead>
+              <tbody>
+                <tr><td>当前版本</td><td>v1.9.29（versionCode 10929）</td></tr>
+                <tr><td>安装包文件名</td><td><span class="code">geshui-1.9.29-dist.apk</span></td></tr>
+                <tr><td>文件大小</td><td>8,686,651 字节（约 8.28 MiB）</td></tr>
+                <tr><td>支持系统</td><td>Android 5.0（API 21）及以上，targetSdk 34</td></tr>
+                <tr><td>包名</td><td><span class="code">com.geshui.mvp</span></td></tr>
+                <tr><td>下载渠道</td><td>本页 GitHub Releases；发行站镜像 <span class="code">https://gs.g0v.info/dl/geshui-latest.apk</span>（始终为最新正式版）</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>安装步骤</h3>
+          <ol>
+            <li><strong>下载安装包</strong>：在首页<a href="index.html#download">下载区</a>点击「GitHub 下载 APK」，或在网络较慢时使用发行站镜像。只需下载这一个 APK 文件。</li>
+            <li><strong>核对 SHA-256</strong>（推荐）：把下载的文件与下面的校验值比对，一致才继续安装。</li>
+            <li><strong>允许未知来源安装</strong>：本应用未上架应用商店。打开下载的 APK 时，按系统提示允许浏览器或文件管理器「安装未知应用」。不同厂商的设置路径略有差异，通常在「设置 → 安全 / 隐私 → 安装未知应用」中。</li>
+            <li><strong>安装并打开</strong>：安装完成后点击图标启动，即可看到内置示例数据的首页。</li>
+          </ol>
+
+          <h3>校验文件完整性</h3>
+          <p>在 Windows PowerShell 中进入下载目录后执行：</p>
+          <pre class="code-block"><code>Get-FileHash .\geshui-1.9.29-dist.apk -Algorithm SHA256</code></pre>
+          <p>在命令提示符（cmd）中执行：</p>
+          <pre class="code-block"><code>certutil -hashfile geshui-1.9.29-dist.apk SHA256</code></pre>
+          <p>在 macOS / Linux 中执行：</p>
+          <pre class="code-block"><code>sha256sum geshui-1.9.29-dist.apk</code></pre>
+          <p>正确的 SHA-256 应为（不区分大小写）：</p>
+          <pre class="code-block"><code>C86DBBD45B33640D52427014B897A88B0B9FA425A8854112159B5D1EFB288576</code></pre>
+          <p>同一版本的校验值也写在 Release 页的 <span class="code">SHA256SUMS.txt</span> 中。若计算结果不一致，说明下载不完整或文件被替换，请删除后重新下载，不要安装。</p>
+
+          <h3>常见安装问题</h3>
+          <ul>
+            <li><strong>提示「解析软件包时出现问题」</strong>：多为下载不完整或系统版本低于 Android 5.0。请重新下载并校验 SHA-256。</li>
+            <li><strong>提示「未知来源」或厂商风险警告</strong>：本应用没有在应用商店上架，系统会给出提醒。请确认文件来自本页列出的渠道且校验值一致后，再自行决定是否继续安装。</li>
+            <li><strong>首次打开没有网络也能看到界面</strong>：内置示例数据随安装包提供，离线也能浏览与练习；激活兑换、实名与公告更新需要联网。</li>
+          </ul>
+
+          <h2 id="tour">界面导览</h2>
+          <p>应用底部有五个常驻标签，和常见个税 App 的布局一致：</p>
+          <div class="kv">
+            <div><b>首页</b><span>搜索栏、通知公告、年度汇算专题卡片、重点服务推荐与常用服务入口。</span></div>
+            <div><b>待办</b><span>待办事项列表，查看需要处理或熟悉的流程入口。</span></div>
+            <div><b>办&amp;查</b><span>办税与查询服务的集中入口，包括年度汇算、专项附加扣除、纳税记录开具等。</span></div>
+            <div><b>消息</b><span>消息中心：查看消息列表与详情；在设置页可编辑消息内容与置顶状态。</span></div>
+            <div><b>我的</b><span>个人信息卡片，家庭成员、任职受雇、银行卡三张卡片，以及关怀版、安全中心、帮助中心、关于&amp;更新等入口。</span></div>
+            <div><b>设置页（隐藏入口）</b><span>在「我的」页<strong>长按顶部头像约 1.5 秒</strong>进入，是数据维护与激活的入口。</span></div>
+          </div>
+          <div class="callout info">
+            <span class="ci">i</span>
+            <div>首页顶部会展示公告与年度汇算专题。公告内容可在设置页「消息」分页编辑；应用内的提示文案仅作界面演示。</div>
+          </div>
+
+          <h2 id="activate">激活与授权</h2>
+          <p>GS-REVERSE 采用「设备绑定 + 激活券」的方式解锁完整展示能力，不设账号密码，也不需要注册手机号。</p>
+          <h3>未激活状态</h3>
+          <ul>
+            <li>可以打开并浏览各页面，查看内置示例数据。</li>
+            <li>界面显示「未激活·防伪码」水印。</li>
+            <li>部分功能受限：收入明细只读，纳税记录无法开具或导出凭证。</li>
+          </ul>
+          <h3>如何激活</h3>
+          <ol>
+            <li>进入设置页：<strong>「我的」→ 长按顶部头像约 1.5 秒</strong>。</li>
+            <li>在「收入明细」分页顶部点击「<strong>激活本机 →</strong>」，进入激活页面。</li>
+            <li>在激活页复制本机「<strong>设备码</strong>」（一串 32 位字符）。设备码由安装包与设备环境生成，换机、清除应用数据或重置后可能变化。</li>
+            <li>把设备码发给发行方获取激活码。激活码以 <span class="code">GS2-</span> 开头，一码一机，由发行方按设备签发。</li>
+            <li>回到激活页输入激活码，保持联网并点击「激活」。兑换成功后本机即完成绑定，水印移除，完整功能解锁。</li>
+          </ol>
+          <h3>获取激活码</h3>
+          <p>本发行页不提供在线支付，也不附带任何可用的激活码。如需获取或对激活状态有疑问，请到 <a href="https://github.com/gs-reverse/geshui/issues" target="_blank" rel="noopener">GitHub 仓库 Issues</a> 咨询。设备码可以公开提供；<strong>不要</strong>在公开 Issue 中附带姓名、身份证号等个人信息。</p>
+          <div class="callout warn">
+            <span class="ci">!</span>
+            <div><strong>换机提醒：</strong>激活码与当前设备绑定。更换手机、卸载重装或清除应用数据后设备码可能改变，需要重新获取激活码。激活和兑换需要联网，请保持网络可用。</div>
+          </div>
+
+          <h2 id="identity">实名信息：每台设备仅可修改一次</h2>
+          <p>「个人资料」中的<strong>姓名</strong>与<strong>身份证号（证件号码）</strong>是发行版中唯一受到修改次数限制的两项。规则如下：</p>
+          <ul>
+            <li>每台设备默认拥有 <strong>1 次</strong>实名修改额度，首次提交后即被扣除，之后再次修改会被拒绝。</li>
+            <li>额度以服务端台账为准：<strong>卸载重装、清除应用数据、退出登录、恢复默认数据都不会重置</strong>。</li>
+            <li>额度用完后，尝试绑定其他身份同样会被拒绝。只有发行方管理端在必要情况下可以重置或解绑。</li>
+            <li>这条规则<strong>只适用于姓名与身份证号两项</strong>。手机号等普通资料、收入明细、家庭成员、任职受雇、银行卡、消息等内容都可以随时修改，没有次数上限。</li>
+          </ul>
+          <div class="callout ok">
+            <span class="ci">✓</span>
+            <div><strong>提交前请核对。</strong>由于本应用是练习工具，推荐使用示例信息；确实需要填写时请仔细检查姓名与证件号码，提交后无法自行更改。</div>
+          </div>
+          <p>为什么只限制这两项？实名两项是整套界面里最具身份属性、也最容易被误改的信息；把它们单独管控，可以在不干扰其他本地数据自由编辑的前提下，让练习数据保持一致性。</p>
+
+          <h2 id="records">资料与收入明细</h2>
+          <p>日常使用最多的两类操作，都从设置页开始：<strong>「我的」→ 长按头像约 1.5 秒</strong>。设置页顶部有六个分页：收入明细、个人资料、消息、家庭成员、任职受雇、银行卡。</p>
+          <h3>查看收入纳税明细</h3>
+          <ol>
+            <li>在首页或「办&amp;查」中点击「<strong>收入纳税明细</strong>」。</li>
+            <li>选择纳税年度、所得类型与税款所属期（可选全部或指定月份），点击查询。</li>
+            <li>结果页顶部显示该年度的个人所得税申报收入、已申报个人所得税额等合计；下方按月列出每条记录的类型、月份、所得项目小类、扣缴义务人、收入与已申报税额。</li>
+            <li>点击任意一条进入<strong>记录详情</strong>，可查看并编辑税款所属期、所得项目小类、扣缴义务人、纳税人识别号、主管税务机关、申报渠道与日期、收入、已申报税额、费用、减除费用、专项扣除、其他扣除、捐赠、减免税额等字段。</li>
+          </ol>
+          <h3>在设置页维护收入明细</h3>
+          <p>进入设置页的「<strong>收入明细</strong>」分页，可以使用以下工具：</p>
+          <ul>
+            <li><strong>按月网格编辑</strong>：以 12 个月网格展示全年记录，点击月份进行编辑或清空；支持起始值、每月递增填充空行，自动计算各月税额，并可添加奖金或其他所得。保存后列表、详情与汇总同步更新。</li>
+            <li><strong>一键生成整年数据</strong>：给出月薪与奖金，按累计预扣法自动铺满 12 个月，适合快速练第二年、第三年的汇算演示。</li>
+            <li><strong>单条记录编辑</strong>：在记录详情中修改任意字段后保存，相关合计与年度汇算结果随之重新计算。</li>
+            <li><strong>批量导入（从 Excel 复制粘贴）</strong>：展开「批量导入」，在 Excel 中选中表格区域复制，粘贴到文本框后点击「解析」，预览无误再追加导入。支持 Excel、CSV、TSV 文本；可识别常见中文表头，如税款所属期、税前收入、本期预扣税额、所得项目小类、扣缴义务人，以及工资月份、申报日期、收入、已申报税额、到手工资、所得类型等列。</li>
+            <li><strong>导出 / 导入数据包</strong>：导出一个 JSON 数据包保存到文件；换机或重装前先导出，需要时再导入恢复。</li>
+            <li><strong>恢复默认数据</strong>：回到内置示例数据（已获得过默认数据的设备会保留自己的那一份）。此操作<strong>不会</strong>恢复实名修改额度。</li>
+            <li><strong>清空全部收入明细</strong>：需要多次确认，防止误触，清空后合计归零。</li>
+          </ul>
+          <div class="callout info">
+            <span class="ci">i</span>
+            <div>如果你在应用里看到的数据与本文示例不同，通常是因为该机之前已改过数据或已获得过一份默认数据——本地已改动的数据不会被后续默认值覆盖。</div>
+          </div>
+
+          <h2 id="profile">家庭成员、任职受雇与银行卡</h2>
+          <p>「我的」页顶部三张卡片对应三类资料，也可以从设置页切换到对应分页编辑：</p>
+          <ul>
+            <li><strong>个人资料</strong>：姓名、证件号码、手机号。普通资料项随时可改；姓名与证件号码适用<a href="#identity">实名仅改一次</a>的规则。</li>
+            <li><strong>家庭成员</strong>：添加、编辑、删除家庭成员信息（姓名、证件类型与号码、与本人关系等）。</li>
+            <li><strong>任职受雇</strong>：维护任职受雇单位信息（单位名称、纳税人识别号、任职受雇日期等）。</li>
+            <li><strong>银行卡</strong>：添加、编辑、删除银行卡信息（开户行、卡号等）。</li>
+            <li><strong>消息</strong>：在「消息」分页编辑消息的标题、正文、日期、是否置顶；置顶的消息会展示在首页公告位置。</li>
+          </ul>
+          <p>以上内容均保存在本机，修改后立即写入应用存储，随时可再次编辑，没有次数上限。</p>
+
+          <h2 id="demo">综合所得年度汇算与纳税记录开具（演示）</h2>
+          <div class="callout warn">
+            <span class="ci">!</span>
+            <div><strong>以下流程全部为界面演示：</strong>不连接任何税务系统或银行，不提交真实申报，不产生缴款、退税或纳税记录。页面中的数字只依据你本机的练习数据计算。</div>
+          </div>
+          <h3>综合所得年度汇算</h3>
+          <p>从首页或「办&amp;查」进入「综合所得年度汇算」，在页面顶部切换年度：</p>
+          <ul>
+            <li>查看「收入与扣除（年度）」：综合所得收入、减除费用、专项扣除（三险一金）、专项附加扣除、应纳税所得额等。</li>
+            <li>查看「税款计算」：应纳税额、已缴税额与应补（退）税额；有应补或应退时以醒目颜色标示。</li>
+            <li>点击「开始申报」进入后续演示页面；申报记录、受理回执等均为本地模拟，不会被发送到任何地方。</li>
+          </ul>
+          <h3>纳税记录开具</h3>
+          <p>从「办&amp;查」或首页常用服务进入「纳税记录开具」：</p>
+          <ol>
+            <li>选择证件类型与开具起止年月。</li>
+            <li>按住滑块拖动到最右侧完成验证。</li>
+            <li>点击「生成纳税记录」，查看生成的预览页面；激活后可导出为图片。生成的记录仅供界面演示，不是真实纳税记录，不具法律效力。</li>
+          </ol>
+          <p>未激活时无法开具，详见<a href="#activate">激活与授权</a>。在其他入口（专项附加扣除、个人养老金、经营所得申报、捐赠扣除、涉税专业服务等）看到的页面同样只作界面预览，不进入真实业务系统。</p>
+
+          <h2 id="care">关怀版</h2>
+          <p>在「我的」页点击「<strong>切换关怀版</strong>」，即可进入关怀版首页：使用更大的字号、更醒目的图标与四宫格大卡片，重点服务一目了然，适合视力不便或偏好大按钮的用户。关怀版右上角可随时「<strong>切换标准版</strong>」，两个版本共享同一份数据，切换不会丢失任何内容。</p>
+
+          <h2 id="privacy">数据、隐私与联网</h2>
+          <h3>数据存在哪里</h3>
+          <ul>
+            <li><strong>业务数据在本机</strong>：资料、收入明细、家庭成员、任职受雇、银行卡、消息以及激活凭证等，主要保存在应用私有存储（<code>localStorage</code>）中。未 root 的其他应用无法直接读取。</li>
+            <li><strong>以下内容保存在发行方服务器</strong>：设备码、激活券兑换与设备绑定记录、授权校验记录；提交实名或修改实名时上传的姓名与证件号码及修改次数台账；设备版本与公告下发记录。它们用于激活授权、实名次数管控、版本与公告送达。</li>
+            <li><strong>激活兑换与实名提交的普通日志</strong>：服务器可能记录请求来源 IP、客户端版本等必要信息，用于防滥用与问题排查。</li>
+          </ul>
+          <h3>哪些操作会联网</h3>
+          <ul>
+            <li>激活券兑换、授权校验与吊销检查。</li>
+            <li>实名信息绑定与修改（次数由服务端判定）。</li>
+            <li>检查版本公告、拉取首次默认数据、接收服务端下发的消息。</li>
+          </ul>
+          <p>联网请求发往发行方服务 <span class="code">gs.g0v.info</span>。应用的图片与样式等界面资源随安装包内置，不依赖第三方内容分发网络。除此之外，应用不接入电子税务局、银行、支付平台或征信系统。</p>
+          <h3>数据备份与清除</h3>
+          <ul>
+            <li><strong>备份</strong>：设置页「收入明细」分页内使用「导出数据包」保存 JSON 文件。</li>
+            <li><strong>清除本机数据</strong>：使用「清空全部收入明细」或「恢复默认数据」；或在系统设置中清除应用数据 / 卸载应用。这些操作只影响本机，不会重置服务端的实名修改次数。</li>
+            <li><strong>隐私建议</strong>：练习时优先使用示例或虚构信息。不要上传真实身份证照片、银行流水或密码；本应用没有也不需要这些信息。</li>
+          </ul>
+
+          <h2 id="support">更新、反馈与版本</h2>
+          <h3>版本与更新</h3>
+          <ul>
+            <li>当前公开发行版本：<strong>v1.9.29（versionCode 10929，2026-12-19）</strong>。</li>
+            <li>新版本会发布在本仓库的 Releases 页面与发行站；应用内也会通过公告提示版本变化。</li>
+            <li>低于最低支持版本时，应用可能弹出升级提示。请以本页与 GitHub Releases 提供的安装包为准。</li>
+            <li>暂未提供 iOS 版本与网页版公开下载。</li>
+          </ul>
+          <h3>反馈问题</h3>
+          <p>欢迎到 <a href="https://github.com/gs-reverse/geshui/issues" target="_blank" rel="noopener">GitHub Issues</a> 反馈。请附上：应用版本号（设置页或「关于&amp;更新」可见）、手机机型、Android 版本、复现步骤与期望结果。涉及界面问题时，可附一张截图——但请先确认截图里没有你的真实姓名、证件号码、税号或收入明细，或先用示例数据复现。</p>
+          <h3>版本记录</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>版本</th><th>日期</th><th>说明</th></tr></thead>
+              <tbody>
+                <tr><td>v1.9.29</td><td>2026-12-19</td><td>公开发行页与 GitHub Release 首次上线；Android 安装包 8.28 MiB，附 SHA-256 校验。</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="callout warn">
+            <span class="ci">!</span>
+            <div>继续使用前，请阅读<a href="disclaimer.html">免责声明</a>。使用本应用即表示你理解并接受：它只是学习与界面演示工具，不能替代官方办税渠道。</div>
+          </div>
+          <div class="doc-end">
+            <a href="index.html#download">← 返回下载安装包</a>
+            <a href="disclaimer.html">阅读免责声明 →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand-col">
+        <a class="foot-brand" href="index.html"><span class="brand-mark">GS</span>GS-REVERSE</a>
+        <p class="foot-about">个税 App 界面复刻练习版。把常用界面与操作流程做成可以随时练、随时改的本地工具，帮你先熟悉、再上场。</p>
+      </div>
+      <div class="foot-col">
+        <h4>产品</h4>
+        <a href="index.html#features">功能特性</a>
+        <a href="index.html#screens">界面截图</a>
+        <a href="index.html#download">下载安装</a>
+        <a href="index.html#faq">常见问题</a>
+      </div>
+      <div class="foot-col">
+        <h4>文档</h4>
+        <a href="guide.html">使用说明书</a>
+        <a href="guide.html#identity">实名与数据</a>
+        <a href="guide.html#privacy">隐私与联网</a>
+        <a href="disclaimer.html">免责声明</a>
+      </div>
+      <div class="foot-col">
+        <h4>项目</h4>
+        <a href="https://github.com/gs-reverse/geshui" target="_blank" rel="noopener">GitHub 仓库</a>
+        <a href="https://github.com/gs-reverse/geshui/releases" target="_blank" rel="noopener">版本发布</a>
+        <a href="https://github.com/gs-reverse/geshui/issues" target="_blank" rel="noopener">问题反馈</a>
+        <a href="llms.txt">llms.txt</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div class="dis">GS-REVERSE 为非官方个人学习项目，与国家税务总局及任何税务机关无关联、未获其授权或认可。应用内展示的申报、缴款、退税与记录开具均为本地演示，不具任何法律效力。</div>
+      <div>© <span data-year>2026</span> GS-REVERSE · 仅供学习与界面练习</div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
