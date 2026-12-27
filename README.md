@@ -4,7 +4,7 @@
 >
 > **非官方学习工具**：不接入任何税务系统，不能用于真实申报、缴款、退税或开具纳税记录。
 
-**发行页**：<https://gs-reverse.github.io/geshui/> · **最新版本**：v1.9.30（versionCode 10930）· **平台**：Android 5.0+
+**发行页**：<https://gs-reverse.github.io/geshui/> · **最新版本**：v1.9.31（versionCode 10931）· **平台**：Android 5.0+
 
 <p>
   <img src="screens/01-home.png" width="230" alt="GS-REVERSE 首页（标准版）">
@@ -18,7 +18,7 @@
 
 ## 这是什么
 
-GS-REVERSE 是一个用 **H5/WebView** 实现的个税 App 界面复刻练习版：26 个页面还原了首页、待办、办&查、消息、我的五大标签，以及收入纳税明细、个人资料、家庭成员、任职受雇、银行卡、综合所得年度汇算、纳税记录开具、关怀版等高频界面与流程。安装包约 **8.29 MiB**，轻量、启动快。
+GS-REVERSE 是一个用 **H5/WebView** 实现的个税 App 界面复刻练习版：26 个页面还原了首页、待办、办&查、消息、我的五大标签，以及收入纳税明细、个人资料、家庭成员、任职受雇、银行卡、综合所得年度汇算、纳税记录开具、关怀版等高频界面与流程。安装包约 **8.64 MiB**，轻量、启动快。
 
 它适合：想提前熟悉个税 App 界面与操作路径的用户、做 UI/交互研究的设计师与开发者、以及想有一个可自由折腾的本地数据面板来练习汇算计算的人。
 
@@ -28,6 +28,7 @@ GS-REVERSE 是一个用 **H5/WebView** 实现的个税 App 界面复刻练习版
 - **收入纳税明细**：按年度、税种、所得类型查询；合计与按月记录列表；单条记录可查看并编辑扣缴义务人、纳税人识别号、主管税务机关、申报渠道、各项扣除等完整字段。
 - **资料随时可改**：个人资料、家庭成员、任职受雇、银行卡、消息均可随时增删改；本地改过的数据不会被后续默认值覆盖。
 - **数据工具**：设置页内置按月网格编辑、按累计预扣法一键生成整年数据、从 Excel 复制粘贴批量导入（Excel/CSV/TSV）、JSON 数据包导出/导入、恢复默认、清空明细（多次确认）。
+- **应用名称与图标**：自 v1.9.31 起随官方 2.3.8 更名「个人税费」，启用新版 12366 中国税务图标与全屏启动画面；升级保留本地数据。
 - **示例种子数据**：自 v1.9.30 起，首次安装内置的扣缴单位、税号、税务机关与明细均为示例信息（示例公司「星河示例科技有限公司」），不包含真实扣缴单位；已经有本地数据的用户升级后保留自己的原数据。
 - **综合所得年度汇算（演示）**：查看收入与扣除、税款计算、应补（退）税额，按年度切换。
 - **纳税记录开具（演示）**：选择证件与起止年月，拖动滑块后生成预览；激活后可导出凭证图片。
@@ -35,31 +36,31 @@ GS-REVERSE 是一个用 **H5/WebView** 实现的个税 App 界面复刻练习版
 - **激活与设备绑定**：Ed25519 v2 激活券（`GS2-` 开头），一码一机，联网兑换，解除未激活水印与只读限制；授权按所选档位计时，四档期限与到期说明见下文「授权档位与期限」。
 - **实名两项单独管控**：仅「姓名 + 身份证号」每台设备限改 1 次，以服务端台账为准，卸载重装不清零；其余本地数据不受影响。
 
-## 下载 v1.9.30
+## 下载 v1.9.31
 
 | 渠道 | 地址 |
 | --- | --- |
-| GitHub Releases（推荐） | <https://github.com/gs-reverse/geshui/releases/download/v1.9.30/geshui-1.9.30-dist.apk> |
+| GitHub Releases（推荐） | <https://github.com/gs-reverse/geshui/releases/download/v1.9.31/geshui-1.9.31-dist.apk> |
 | 发行站镜像（始终最新正式版） | <https://gs.g0v.info/dl/geshui-latest.apk> |
-| 校验文件 | <https://github.com/gs-reverse/geshui/releases/download/v1.9.30/SHA256SUMS.txt> |
+| 校验文件 | <https://github.com/gs-reverse/geshui/releases/download/v1.9.31/SHA256SUMS.txt> |
 
 | 项目 | 值 |
 | --- | --- |
-| 文件名 | `geshui-1.9.30-dist.apk` |
+| 文件名 | `geshui-1.9.31-dist.apk` |
 | 包名 | `com.geshui.mvp` |
-| 版本 | v1.9.30（versionCode 10930） |
-| 大小 | 8,690,747 字节（约 8.29 MiB） |
+| 版本 | v1.9.31（versionCode 10931） |
+| 大小 | 9,063,559 字节（约 8.64 MiB） |
 | 系统 | Android 5.0（API 21）及以上，targetSdk 34 |
-| **SHA-256** | `E2FB9404733750D2151B7DBE8EFC91558D6D329FC656743424C0B1B121B33B40` |
+| **SHA-256** | `175ABB8A75047ED8DF3151F20640D6F7EF618C1DF171B67C820CD30368F1A1A5` |
 
 下载后请校验文件完整性（不一致请勿安装）：
 
 ```powershell
-Get-FileHash .\geshui-1.9.30-dist.apk -Algorithm SHA256
+Get-FileHash .\geshui-1.9.31-dist.apk -Algorithm SHA256
 ```
 
 ```bash
-sha256sum geshui-1.9.30-dist.apk
+sha256sum geshui-1.9.31-dist.apk
 ```
 
 安装：本应用未上架应用商店。打开下载好的 APK，按系统提示允许「安装未知应用」，完成安装即可。详细步骤与常见问题见[使用说明书](https://gs-reverse.github.io/geshui/guide.html#install)。
