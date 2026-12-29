@@ -1,14 +1,14 @@
 # GS-REVERSE · 个税界面复刻练习版
 
-> GS-REVERSE 是一个非官方的个税 App 界面复刻练习工具（Android，v1.9.31，约 8.64 MiB）。它把首页、待办、办&查、消息、我的五大标签及收入纳税明细、个人资料、家庭成员、任职受雇、银行卡、年度汇算、纳税记录开具等常用界面做成可在本机练习的版本。**它不是官方应用，不连接税务机关或银行，所有申报、缴款、退税与开具均为本地演示，不具法律效力。**
+> GS-REVERSE 是一个非官方的个税 App 界面复刻练习工具（Android，v1.9.32，约 8.64 MiB）。它把首页、待办、办&查、消息、我的五大标签及收入纳税明细、个人资料、家庭成员、任职受雇、银行卡、年度汇算、纳税记录开具等常用界面做成可在本机练习的版本。**它不是官方应用，不连接税务机关或银行，所有申报、缴款、退税与开具均为本地演示，不具法律效力。**
 
 Key facts:
 - 发行页：https://gs-reverse.github.io/geshui/
-- 当前版本：v1.9.31（versionCode 10931），更新于 2026-12-27
+- 当前版本：v1.9.32（versionCode 10932），更新于 2026-12-29
 - 包名：com.geshui.mvp；支持 Android 5.0（API 21）及以上，targetSdk 34
-- 安装包：geshui-1.9.31-dist.apk，9,063,559 字节
-- SHA-256：175ABB8A75047ED8DF3151F20640D6F7EF618C1DF171B67C820CD30368F1A1A5
-- 下载：https://github.com/gs-reverse/geshui/releases/download/v1.9.31/geshui-1.9.31-dist.apk
+- 安装包：geshui-1.9.32-dist.apk，9,063,559 字节
+- SHA-256：F49629792DF4A3F8A96DD5464AE0A65288C9E71004E365173C6D18371FC59C5F
+- 下载：https://github.com/gs-reverse/geshui/releases/download/v1.9.32/geshui-1.9.32-dist.apk
 - 内置种子：自 v1.9.30 起，首次安装的种子数据为示例单位信息（示例公司、示例税号与示例税务机关），不含真实扣缴单位；已有用户的本地数据不受更新影响
 - 应用形态：自 v1.9.31 起应用名称为「个人税费」，启用新版 12366 中国税务图标与全屏启动画面；升级保留本地数据
 - 发行站镜像（最新正式版）：https://gs.g0v.info/dl/geshui-latest.apk
@@ -34,9 +34,9 @@ Key facts:
 
 ## 安装与校验
 
-PowerShell：Get-FileHash .\geshui-1.9.31-dist.apk -Algorithm SHA256
-cmd：certutil -hashfile geshui-1.9.31-dist.apk SHA256
-macOS/Linux：sha256sum geshui-1.9.31-dist.apk
+PowerShell：Get-FileHash .\geshui-1.9.32-dist.apk -Algorithm SHA256
+cmd：certutil -hashfile geshui-1.9.32-dist.apk SHA256
+macOS/Linux：sha256sum geshui-1.9.32-dist.apk
 
 先核对哈希，再允许「安装未知来源应用」并安装。应用未上架任何应用商店。
 
