@@ -4,7 +4,7 @@
 >
 > **非官方学习工具**：不接入任何税务系统，不能用于真实申报、缴款、退税或开具纳税记录。
 
-**发行页**：<https://gs-reverse.github.io/geshui/> · **最新版本**：v1.9.32（versionCode 10932）· **平台**：Android 5.0+
+**发行页**：<https://gs-reverse.github.io/geshui/> · **最新版本**：v1.9.33（versionCode 10933）· **平台**：Android 5.0+
 
 <p>
   <img src="screens/01-home.png" width="230" alt="GS-REVERSE 首页（标准版）">
@@ -36,31 +36,31 @@ GS-REVERSE 是一个用 **H5/WebView** 实现的个税 App 界面复刻练习版
 - **激活与设备绑定**：Ed25519 v2 激活券（`GS2-` 开头），一码一机，联网兑换，解除未激活水印与只读限制；授权按所选档位计时，四档期限与到期说明见下文「授权档位与期限」。
 - **实名两项单独管控**：仅「姓名 + 身份证号」每台设备限改 1 次，以服务端台账为准，卸载重装不清零；其余本地数据不受影响。
 
-## 下载 v1.9.32
+## 下载 v1.9.33
 
 | 渠道 | 地址 |
 | --- | --- |
-| GitHub Releases（推荐） | <https://github.com/gs-reverse/geshui/releases/download/v1.9.32/geshui-1.9.32-dist.apk> |
+| GitHub Releases（推荐） | <https://github.com/gs-reverse/geshui/releases/download/v1.9.33/geshui-1.9.33-dist.apk> |
 | 发行站镜像（始终最新正式版） | <https://gs.g0v.info/dl/geshui-latest.apk> |
-| 校验文件 | <https://github.com/gs-reverse/geshui/releases/download/v1.9.32/SHA256SUMS.txt> |
+| 校验文件 | <https://github.com/gs-reverse/geshui/releases/download/v1.9.33/SHA256SUMS.txt> |
 
 | 项目 | 值 |
 | --- | --- |
-| 文件名 | `geshui-1.9.32-dist.apk` |
+| 文件名 | `geshui-1.9.33-dist.apk` |
 | 包名 | `com.geshui.mvp` |
-| 版本 | v1.9.32（versionCode 10932） |
+| 版本 | v1.9.33（versionCode 10933） |
 | 大小 | 9,063,559 字节（约 8.64 MiB） |
 | 系统 | Android 5.0（API 21）及以上，targetSdk 34 |
-| **SHA-256** | `F49629792DF4A3F8A96DD5464AE0A65288C9E71004E365173C6D18371FC59C5F` |
+| **SHA-256** | `672F215B14978C89D96ACBA51FDB26C9E2F4C97CBA2A092D3911CE2D73412BBDC` |
 
 下载后请校验文件完整性（不一致请勿安装）：
 
 ```powershell
-Get-FileHash .\geshui-1.9.32-dist.apk -Algorithm SHA256
+Get-FileHash .\geshui-1.9.33-dist.apk -Algorithm SHA256
 ```
 
 ```bash
-sha256sum geshui-1.9.32-dist.apk
+sha256sum geshui-1.9.33-dist.apk
 ```
 
 安装：本应用未上架应用商店。打开下载好的 APK，按系统提示允许「安装未知应用」，完成安装即可。详细步骤与常见问题见[使用说明书](https://gs-reverse.github.io/geshui/guide.html#install)。
